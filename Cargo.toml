@@ -1,0 +1,13 @@
+[package]
+name = "zavrex-bedrock-launcher"
+version = "0.1.0"
+edition = "2021"
+description = "Launcher nativo para Minecraft Bedrock en Linux (no oficial) - Zavrex Tonal / IXTELAVAR"
+license = "MIT"
+
+[dependencies]
+gtk4 = "0.9"
+
+[build-dependencies]
+cc = "1"
+pkg-config = "0.3"

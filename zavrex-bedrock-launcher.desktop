@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Zavrex Bedrock Launcher
+Comment=Launcher nativo para Minecraft Bedrock en Linux (no oficial) - Zavrex Tonal / IXTELAVAR
+Exec=zavrex-bedrock-launcher
+Icon=applications-games
+Terminal=false
+Categories=Game;ActionGame;
+StartupNotify=true
+Keywords=minecraft;bedrock;mcpe;zavrex;ixtelavar;tonal;
